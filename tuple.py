@@ -1,0 +1,6 @@
+student=(101,"Pradhi",90.0,"Java")
+print(student)
+numbers=(10,20,30,40)
+print(numbers)
+names=("Arun","Bala","Pradhi")
+print(names)
